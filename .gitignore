@@ -57,3 +57,26 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# dls-harness:begin (managed by dls-harness, edits inside are merged on update)
+# secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+# Claude Code local state
+.claude/settings.local.json
+.claude/.dls-state/
+.claude/worktrees/
+# Java build output
+target/
+build/
+.gradle/
+*.class
+hs_err_pid*
+# dls-harness:end

@@ -1,0 +1,98 @@
+{
+  "version": "0.1.0",
+  "createdBy": "dls-harness 0.1.0",
+  "files": {
+    ".claude/rules/dls/common/git-workflow.md": {
+      "type": "file",
+      "sha256": "e660dd86e294820167b1f0667a432891645f9427aeb9bb3d3f5083c6e8c9c4b3"
+    },
+    ".claude/rules/dls/common/issues-workflow.md": {
+      "type": "file",
+      "sha256": "f41af38af05c1d9a358b7764c4db230c0a1cfb2aa000ab9f4d3e63ba9ceb79e7"
+    },
+    ".claude/rules/dls/common/security.md": {
+      "type": "file",
+      "sha256": "c4d423d1abfe704096b95c8e7e2b1eb51acb7a780e062d6d7ba3a1c09ef6272c"
+    },
+    ".claude/rules/dls/common/testing.md": {
+      "type": "file",
+      "sha256": "46b6c22d7c1b77816e2a60cf3ef97617706635f1bdea537b9f63f86c12c3cde5"
+    },
+    ".claude/rules/dls/java/coding-style.md": {
+      "type": "file",
+      "sha256": "ac252066f4ea0268f31f017c4337e7c5bc09aafc99ceada7d3dc303f677b23db"
+    },
+    ".claude/rules/dls/java/testing.md": {
+      "type": "file",
+      "sha256": "a01fcc3fb9bca13bf8757edb0e55b8b2dfb730b2f976b9b84742d6183c73054b"
+    },
+    ".claude/settings.json": {
+      "type": "settings",
+      "sha256": "4693ae7ce765c694efe739383da8479c7abcc3c4cf306008b3dcde3cbf2ca093"
+    },
+    ".github/ISSUE_TEMPLATE/spec.md": {
+      "type": "file",
+      "sha256": "09b2da432141ca7361bde6b1dadb5ae7e985eff7e54f8a9da3c57603dca0193a"
+    },
+    ".github/ISSUE_TEMPLATE/task.md": {
+      "type": "file",
+      "sha256": "3112c5df0251a2e103b17a831d4b4e397614cd1f9c84e334b78c79bb6142e3eb"
+    },
+    ".github/labels.yml": {
+      "type": "file",
+      "sha256": "dfa3920a7a39f63af907ad907f313150e2affb7aeea412b20ddf4ec4474dbddf"
+    },
+    ".github/pull_request_template.md": {
+      "type": "file",
+      "sha256": "5ee98c7e42d60b77561a8c5ebc611fe5c1fa27ab8d9f02d657cf50d429f84d43"
+    },
+    ".gitignore": {
+      "type": "block",
+      "sha256": "ad4ff7f301d29d5b72cb1bf245f5b2094d00ccea218e12c8bad46e41753e20e3"
+    },
+    ".out-of-scope/README.md": {
+      "type": "file",
+      "sha256": "ca667560dedf7310323c53d69f1a192ca522288393f60a3eac02eeadc404c524"
+    },
+    "CLAUDE.md": {
+      "type": "block",
+      "sha256": "f9db881bf7fcfa3e2cbee3f4a9b797187aea8b4f8c04efa1ad2e433bfda9d8b9"
+    },
+    "docs/architecture/adr/README.md": {
+      "type": "file",
+      "sha256": "769e2545ef09de6c4c6f484a83f0cbd18d61da6919459f0831617c171bdfa3bb"
+    },
+    "docs/architecture/archetype.md": {
+      "type": "file",
+      "sha256": "87a976cf307c5ccc30fb803d01b90af360481b9f8f8ee31b327330b130ed0768"
+    },
+    "docs/architecture/contracts/README.md": {
+      "type": "file",
+      "sha256": "ef2e9364fbe28f8fe5272efa952f08a55a5e60455073ed04c5a6082a5dedfc32"
+    },
+    "docs/architecture/conventions.md": {
+      "type": "file",
+      "sha256": "92309934c83255ab35c1c384b7e774c7754e943643c23fc00db3c98781beaa70"
+    },
+    "docs/architecture/diagrams/README.md": {
+      "type": "file",
+      "sha256": "684c26420ae62899c062ad78b33e5a7e892f6ffde9dc4dd5d3be2d066d7ca4f4"
+    },
+    "docs/architecture/glossary.md": {
+      "type": "file",
+      "sha256": "06cce33e47a25ceb92488d5be033cc2be277fcb2eca10d4c21b212d9f374b0da"
+    },
+    "docs/architecture/overview.md": {
+      "type": "file",
+      "sha256": "25371d6a164019ce4a00aa2a04a439ed64c07d97fffed122e1b03949eacefe3f"
+    },
+    "docs/inputs/README.md": {
+      "type": "file",
+      "sha256": "c02a02270e11316e0ac898d698b232927c2a7847387fd45d1e40f094ef160fb9"
+    },
+    "docs/runbooks/README.md": {
+      "type": "file",
+      "sha256": "11705b26fe726115122f0b86ed962781ae2a2465ecc9cf7a067c0f53ebabc376"
+    }
+  }
+}
